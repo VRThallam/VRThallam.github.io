@@ -232,7 +232,7 @@ const SITE_DATA = {
     "Centre of Natural Hazards and Disaster Science (CNDS)",
     "eSSENCE (e-Science Collaboration)",
     "AI Sweden",
-    "Climate Change AI Nordics",
+    "Climate AI Nordics",
     "Nordic-RSE Association",
     "EC-Earth4 Consortium",
     "Swedish Meteorological Society",

@@ -32,7 +32,7 @@ const SITE_DATA = {
         { label: "Structural uncertainty in Euro-Atlantic ARs (Sci. Rep., 2025)", url: "https://doi.org/10.1038/s41598-025-19685-1" },
         { label: "PhD Thesis — Uppsala University (DiVA, 2025)", url: "https://uu.diva-portal.org/smash/resultList.jsf?query=Venugopal+Thandlam" },
         { label: "Euro-Atlantic AR variability (Theor. Appl. Climatol., 2021)", url: "https://doi.org/10.1007/s00704-021-03776-w" },
-        { label: "Rivers in the Sky Review (2022)", url: "https://dx.doi.org/10.13140/RG.2.2.23875.58404" },
+        { label: "Rivers in the Sky Review (2022)", url: "https://doi.org/10.13140/RG.2.2.23875.58404" },
         { label: "Early Warning Systems (J. Extreme Events, 2019)", url: "https://doi.org/10.1142/S2345737619500039" }
       ],
       notes: "Also includes accepted paper in npj Natural Hazards (2025/2026) and 2026 revisions in Journal of Climate (parametric AR uncertainty) & Scientific Reports (AR scaling metrics)."
@@ -82,8 +82,8 @@ const SITE_DATA = {
       title: "Satellite Remote Sensing & Neural Network Atmospheric Profile Retrieval",
       description: "Developed artificial neural network algorithms combining geostationary satellite observations with GPS Radio Occultation (GPSRO) profiles to enhance the vertical resolution of atmospheric relative humidity data (M.Tech thesis at NRSC/ISRO, Hyderabad).",
       links: [
-        { label: "Enhancing vertical resolution of satellite profiles via ML (IJAR, 2018)", url: "https://dx.doi.org/10.21474/IJAR01/7836" },
-        { label: "Neural Network RH Profile Retrieval (ResearchGate, 2012)", url: "https://dx.doi.org/10.13140/RG.2.1.4741.0966" }
+        { label: "Enhancing vertical resolution of satellite profiles via ML (IJAR, 2018)", url: "https://doi.org/10.21474/IJAR01/7836" },
+        { label: "Neural Network RH Profile Retrieval (ResearchGate, 2012)", url: "https://doi.org/10.13140/RG.2.1.4741.0966" }
       ]
     },
     {
@@ -95,7 +95,7 @@ const SITE_DATA = {
       caption: "WWLLN lightning stroke counts across radial bands (colored bars) vs. maximum sustained wind speed (black line) during Bay of Bengal cyclones Mahasen, Kyant, Roanu, and Komen (Banik, Thandlam et al., 2021).",
       links: [
         { label: "Bay of Bengal cyclone–lightning dynamics (Meteorol. Atmos. Phys., 2021)", url: "https://doi.org/10.1007/s00703-021-00824-y" },
-        { label: "North Indian Ocean TCHP Atlas (2012)", url: "https://dx.doi.org/10.13140/RG.2.1.1333.2249" }
+        { label: "North Indian Ocean TCHP Atlas (2012)", url: "https://doi.org/10.13140/RG.2.1.1333.2249" }
       ],
       notes: "Accepted (2026): Stronger air–sea interactions in pre-monsoon cyclones Viyaru and Lehar (Earth Systems and Environment). In prep.: Pre-cyclone ocean state & Bay of Bengal cyclones."
     },
@@ -161,7 +161,7 @@ const SITE_DATA = {
     { year: "2023", type: "journal", title: "Quantifying the role of antecedent Southwestern Indian Ocean capacitance on the summer monsoon rainfall variability over homogeneous regions of India", authors: "<strong>V. Thandlam</strong>, H. Rahaman, A. Rutgersson, et al.", venue: "Scientific Reports, 13, 5553", doi: "https://doi.org/10.1038/s41598-023-32840-w" },
     // --- 2022 ---
     { year: "2022", type: "journal", title: "Quantifying uncertainties in CERES/MODIS downwelling radiation fluxes in the global tropical oceans", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, H. Rahaman, M. Yabaku, V. Kaagita, V. R. Sakirevupalli", venue: "Ocean-Land-Atmosphere Research (SPJ)", doi: "https://doi.org/10.34133/olar.0003" },
-    { year: "2022", type: "conference", title: "Rivers in the sky: Atmospheric rivers and hydro-meteorological extremes — An introduction and review of recent studies", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, E. Sahlée", venue: "Uppsala University / ResearchGate Review", doi: "https://dx.doi.org/10.13140/RG.2.2.23875.58404" },
+    { year: "2022", type: "conference", title: "Rivers in the sky: Atmospheric rivers and hydro-meteorological extremes — An introduction and review of recent studies", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, E. Sahlée", venue: "Uppsala University / ResearchGate Review", doi: "https://doi.org/10.13140/RG.2.2.23875.58404" },
     // --- 2021 ---
     { year: "2021", type: "journal", title: "Spatio-temporal variability of atmospheric rivers and associated atmospheric parameters in the Euro-Atlantic region", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, E. Sahlée", venue: "Theoretical and Applied Climatology", doi: "https://doi.org/10.1007/s00704-021-03776-w" },
     { year: "2021", type: "journal", title: "Understanding the dynamics of tropical cyclones in the Bay of Bengal using lightning data", authors: "T. Banik, <strong>V. Thandlam</strong>, B. K. De, et al.", venue: "Meteorology and Atmospheric Physics, 133, 1505–1522", doi: "https://doi.org/10.1007/s00703-021-00824-y" },
@@ -174,7 +174,7 @@ const SITE_DATA = {
     // --- 2018 ---
     { year: "2018", type: "journal", title: "Improved ocean analysis for the Indian Ocean", authors: "H. Rahaman, <strong>T. Venugopal</strong>, S. G. Penny, D. W. Behringer, M. Ravichandran, et al.", venue: "Journal of Operational Oceanography, 12(1), 16–33", doi: "https://doi.org/10.1080/1755876X.2018.1547261" },
     { year: "2018", type: "journal", title: "Statistical evidence for the role of Southwestern Indian Ocean heat content in the Indian summer monsoon rainfall", authors: "<strong>T. Venugopal</strong>, M. M. Ali, M. A. Bourassa, et al.", venue: "Scientific Reports, 8, 12092", doi: "https://doi.org/10.1038/s41598-018-30552-0" },
-    { year: "2018", type: "journal", title: "Enhancing vertical resolution of satellite atmospheric profile data: A machine learning approach", authors: "<strong>V. Thandlam</strong>, K. Venkatramana", venue: "International Journal of Advanced Research, 6, 542–550", doi: "https://dx.doi.org/10.21474/IJAR01/7836" },
+    { year: "2018", type: "journal", title: "Enhancing vertical resolution of satellite atmospheric profile data: A machine learning approach", authors: "<strong>V. Thandlam</strong>, K. Venkatramana", venue: "International Journal of Advanced Research, 6, 542–550", doi: "https://doi.org/10.21474/IJAR01/7836" },
     { year: "2018", type: "journal", title: "An alternate and a better approach to estimate geostrophic velocities in the Bay of Bengal in the absence of salinity profiles", authors: "<strong>V. Thandlam</strong>, T. V. S. Uday Bhaskar", venue: "International Journal of Oceans and Oceanography, 12(1), 29–41", doi: "https://www.researchgate.net/publication/326697302_An_Alternate_and_a_Better_Approach_to_Estimate_Geostrophic_Velocities_in_the_Bay_of_Bengal_in_the_Absence_of_Salinity_Profiles" },
     { year: "2018", type: "journal", title: "Phytoplankton response to the contrasting physical regimes in the eastern Arabian Sea during the northeast monsoon", authors: "A. V. Chandrasekhara Rao, S. Kurian, P. J. Vidya, M. Gauns, D. M. Shenoy, A. Mulla, H. Naik, <strong>T. Venugopal Reddy</strong>, S. W. A. Naqvi", venue: "Journal of Marine Systems, 182, 56–66", doi: "https://doi.org/10.1016/j.jmarsys.2018.02.002" },
     // --- 2017 ---
@@ -184,8 +184,8 @@ const SITE_DATA = {
     // --- 2015 ---
     { year: "2015", type: "journal", title: "Relationship between ocean mean temperatures and Indian summer monsoon rainfall", authors: "M. M. Ali, P. V. Nagamani, N. Sharma, <strong>R. T. Venugopal</strong>, M. Rajeevan, G. J. Goni, M. A. Bourassa", venue: "Atmospheric Science Letters, 16(3), 408–413", doi: "https://doi.org/10.1002/asl2.576" },
     // --- 2012 ---
-    { year: "2012", type: "conference", title: "An Atlas of the Tropical Cyclone Heat Potential of the North Indian Ocean", authors: "P. V. Nagamani, <strong>T. Venugopal</strong>, M. M. Ali, G. J. Goni, V. G. Krishna, T. U. Bhaskar, V. Bhanu", venue: "ISRO / INCOIS Technical Atlas", doi: "https://dx.doi.org/10.13140/RG.2.1.1333.2249" },
-    { year: "2012", type: "thesis", title: "A Neural Network Approach to Improve the Vertical Resolution of Atmospheric Relative Humidity Profiles from Geostationary Satellites", authors: "<strong>T. Venugopal</strong>, N. Sharma, M. M. Ali, S. Vijaya Bhaskar Rao", venue: "M.Tech Thesis / NRSC-ISRO Research Report", doi: "https://dx.doi.org/10.13140/RG.2.1.4741.0966" }
+    { year: "2012", type: "conference", title: "An Atlas of the Tropical Cyclone Heat Potential of the North Indian Ocean", authors: "P. V. Nagamani, <strong>T. Venugopal</strong>, M. M. Ali, G. J. Goni, V. G. Krishna, T. U. Bhaskar, V. Bhanu", venue: "ISRO / INCOIS Technical Atlas", doi: "https://doi.org/10.13140/RG.2.1.1333.2249" },
+    { year: "2012", type: "thesis", title: "A Neural Network Approach to Improve the Vertical Resolution of Atmospheric Relative Humidity Profiles from Geostationary Satellites", authors: "<strong>T. Venugopal</strong>, N. Sharma, M. M. Ali, S. Vijaya Bhaskar Rao", venue: "M.Tech Thesis / NRSC-ISRO Research Report", doi: "https://doi.org/10.13140/RG.2.1.4741.0966" }
   ],
 
   grants: [

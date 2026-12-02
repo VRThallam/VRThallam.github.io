@@ -203,18 +203,20 @@ img {
 /* ---------- Left Sticky Profile Sidebar ---------- */
 .sidebar {
   position: sticky;
-  top: calc(var(--nav-height) + 24px);
+  top: calc(var(--nav-height) + 20px);
+  max-height: calc(100vh - var(--nav-height) - 32px);
+  overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 26px 22px;
+  padding: 20px 18px;
   box-shadow: var(--shadow-sm);
 }
 
 .avatar-wrap {
-  width: 148px;
-  height: 148px;
-  margin: 0 auto 18px;
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 14px;
   border-radius: 50%;
   overflow: hidden;
   border: 3px solid var(--surface);
@@ -327,11 +329,12 @@ img {
 .profile-links a {
   display: flex;
   align-items: center;
-  gap: 7px;
-  padding: 6px 8px;
+  gap: 6px;
+  padding: 5px 7px;
   border-radius: var(--radius-sm);
-  font-size: 0.81rem;
+  font-size: 0.77rem;
   font-weight: 500;
+  white-space: nowrap;
   color: var(--text-muted);
   border: 1px solid transparent;
 }
@@ -947,7 +950,7 @@ img {
 
 .repo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-top: 14px;
 }

@@ -74,7 +74,7 @@ const SITE_DATA = {
         { label: "Arabian Sea phytoplankton response (J. Marine Systems, 2018)", url: "https://doi.org/10.1016/j.jmarsys.2018.02.002" },
         { label: "Ocean mean temperatures & ISMR (Atmos. Sci. Lett., 2015)", url: "https://doi.org/10.1002/asl2.576" }
       ],
-      notes: "Also includes Bay of Bengal geostrophic velocity estimation without salinity profiles (Int. J. Oceans Oceanogr., 2018)."
+      notes: "Also includes Bay of Bengal geostrophic velocity estimation without salinity profiles (Int. J. Oceans Oceanogr., 2018) and submitted manuscript: Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf (Ocean Science / EGUsphere, egusphere-2026-7700)."
     },
     {
       category: "previous",
@@ -136,6 +136,7 @@ const SITE_DATA = {
 
   publications: [
     // --- Accepted / In Review / In Prep ---
+    { year: "2026", type: "preprint", status: "Submitted", title: "Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf", authors: "A. V. Chandrasekhararao, <strong>V. Thandlam</strong>", venue: "Ocean Science (EGUsphere, egusphere-2026-7700)" },
     { year: "2026", type: "journal", status: "Accepted", title: "Stronger air–sea interactions in pre-monsoon cyclones: Contrasting upper ocean response to Viyaru and Lehar in the Bay of Bengal", authors: "<strong>V. Thandlam</strong>, T. Zhang, P. Malakar, H. Rahaman", venue: "Earth Systems and Environment (ESEV-D-26-00550R3)" },
     { year: "2026", type: "journal", status: "Accepted", title: "Unpacking and navigating complexity in disaster risk reduction", authors: "S. Lindersson, G. Di Baldassarre, C. F. Parker, …, <strong>V. Thandlam</strong>, …, D. Nohrstedt", venue: "npj Natural Hazards" },
     { year: "2026", type: "preprint", status: "Revision Submitted", title: "Domain and Background Field Configuration Drive Parametric Uncertainty in Atmospheric River Detection over the Euro-Atlantic", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, E. Sahlée", venue: "Journal of Climate" },

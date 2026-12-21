@@ -47,7 +47,7 @@ const SITE_DATA = {
         { label: "ML for Ocean Modelling Workshop (Zenodo, 2025)", url: "https://doi.org/10.5281/zenodo.15827422" },
         { label: "ML4Monsoons & GTMBA-ML on GitHub", url: "https://github.com/VRThallam" }
       ],
-      notes: "Active 2026 manuscripts in preparation: S2S ML monsoon prediction, CERES/GTMBA ML gap-filling, NMME & CCSM4 benchmarking, and Pangu-Weather/GraphCast regional skill over India."
+      notes: "Includes 2026 Scientific Reports manuscript (minor revision: medium-range predictability of Indian monsoon rainfall and extremes in global data-driven models) and active manuscripts in preparation: S2S ML monsoon prediction, CERES/GTMBA ML gap-filling, NMME & CCSM4 benchmarking, and Pangu-Weather/GraphCast regional skill over India."
     },
     {
       category: "previous",
@@ -74,7 +74,7 @@ const SITE_DATA = {
         { label: "Arabian Sea phytoplankton response (J. Marine Systems, 2018)", url: "https://doi.org/10.1016/j.jmarsys.2018.02.002" },
         { label: "Ocean mean temperatures & ISMR (Atmos. Sci. Lett., 2015)", url: "https://doi.org/10.1002/asl2.576" }
       ],
-      notes: "Also includes Bay of Bengal geostrophic velocity estimation without salinity profiles (Int. J. Oceans Oceanogr., 2018) and submitted manuscript: Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf (Ocean Science / EGUsphere, egusphere-2026-7700)."
+      notes: "Also includes Bay of Bengal geostrophic velocity estimation without salinity profiles (Int. J. Oceans Oceanogr., 2018) and submitted manuscript: Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf (Ocean Science Journal, OSJO-D-26-00231)."
     },
     {
       category: "previous",
@@ -109,7 +109,7 @@ const SITE_DATA = {
       links: [
         { label: "Atmospheric variability & extreme monsoon precipitation (Discover Atmosphere, 2024)", url: "https://doi.org/10.1007/s44292-024-00021-7" }
       ],
-      notes: "Revision submitted: Benchmarking Regional Climate Variability in CMIP6 over India in the Recent Accelerated Global Warming Epoch."
+      notes: "Revision submitted: Benchmarking Regional Climate Variability in CMIP6 over India in the Recent Accelerated Global Warming Epoch. Submitted (2026): Hydroclimatic regimes and twenty-first-century changes in wet, dry, and warm extremes over the Andaman and Nicobar Islands (Discover Hazards)."
     },
     {
       category: "other",
@@ -136,7 +136,9 @@ const SITE_DATA = {
 
   publications: [
     // --- Accepted / In Review / In Prep ---
-    { year: "2026", type: "preprint", status: "Submitted", title: "Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf", authors: "A. V. Chandrasekhararao, <strong>V. Thandlam</strong>", venue: "Ocean Science (EGUsphere, egusphere-2026-7700)" },
+    { year: "2026", type: "preprint", status: "Minor Revision", title: "Medium-range predictability of Indian monsoon rainfall and wet, warm and cold extremes in global data-driven weather models", authors: "P. Chand, <strong>V. Thandlam</strong>", venue: "Scientific Reports" },
+    { year: "2026", type: "preprint", status: "Submitted", title: "Seasonal reversal of dust and chlorophyll associations in the Arabian Gulf: disentangling physical mixing, retrieval uncertainty, and biological fertilization", authors: "A. V. Chandrasekhararao, <strong>V. Thandlam</strong>", venue: "Ocean Science Journal (OSJO-D-26-00231)" },
+    { year: "2026", type: "preprint", status: "Submitted", title: "Hydroclimatic regimes and twenty-first-century changes in wet, dry, and warm extremes over the Andaman and Nicobar Islands", authors: "V. Kaagita, <strong>V. Thandlam</strong>", venue: "Discover Hazards" },
     { year: "2026", type: "journal", status: "Accepted", title: "Stronger air–sea interactions in pre-monsoon cyclones: Contrasting upper ocean response to Viyaru and Lehar in the Bay of Bengal", authors: "<strong>V. Thandlam</strong>, T. Zhang, P. Malakar, H. Rahaman", venue: "Earth Systems and Environment (ESEV-D-26-00550R3)" },
     { year: "2026", type: "journal", status: "Accepted", title: "Unpacking and navigating complexity in disaster risk reduction", authors: "S. Lindersson, G. Di Baldassarre, C. F. Parker, …, <strong>V. Thandlam</strong>, …, D. Nohrstedt", venue: "npj Natural Hazards" },
     { year: "2026", type: "preprint", status: "Revision Submitted", title: "Domain and Background Field Configuration Drive Parametric Uncertainty in Atmospheric River Detection over the Euro-Atlantic", authors: "<strong>V. Thandlam</strong>, A. Rutgersson, E. Sahlée", venue: "Journal of Climate" },
